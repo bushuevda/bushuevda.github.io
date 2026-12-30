@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Оранжевый градиент фона -->
+    <linearGradient id="orangeBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFB347" />
+      <stop offset="50%" stop-color="#FF8C00" />
+      <stop offset="100%" stop-color="#E65C00" />
+    </linearGradient>
+
+    <!-- Скругление углов (squircle, как у иконок) -->
+    <clipPath id="squircleClip">
+      <path d="M 256 0
+               C 430 0, 512 82, 512 256
+               C 512 430, 430 512, 256 512
+               C 82 512, 0 430, 0 256
+               C 0 82, 82 0, 256 0 Z" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#squircleClip)">
+    <rect width="512" height="512" fill="url(#orangeBg)" />
+
+    <!-- Буквы DB (чёрные, жирный геометрический шрифт) -->
+    <g fill="#000000" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-size="260" text-anchor="middle">
+      <text x="256" y="340" letter-spacing="6">DB</text>
+    </g>
+  </g>
+</svg>

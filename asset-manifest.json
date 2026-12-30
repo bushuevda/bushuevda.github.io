@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/static/css/main.376879ea.css",
+    "main.js": "/static/js/main.4219e8b8.js",
+    "static/js/453.2bd1e341.chunk.js": "/static/js/453.2bd1e341.chunk.js",
+    "static/media/3dcom.mp4": "/static/media/3dcom.662fbcf12043deedbe03.mp4",
+    "static/media/fire_smoke_det.mp4": "/static/media/fire_smoke_det.88ab5924d1129011363a.mp4",
+    "static/media/photo2.png": "/static/media/photo2.b670911e11eaee1e9424.png",
+    "static/media/Itim.ttf": "/static/media/Itim.79e8fcfb9d577df8806f.ttf",
+    "static/media/not_photo_video.jpg": "/static/media/not_photo_video.6e693174b09ed0974dff.jpg",
+    "static/media/up-arrow-upload-svgrepo-com (1).svg": "/static/media/up-arrow-upload-svgrepo-com (1).0f4682f9926b5b759ec22100d882a620.svg",
+    "index.html": "/index.html",
+    "static/media/eng.svg": "/static/media/eng.ea66d13c609ca5015521610c8fe9bc39.svg",
+    "static/media/ru.svg": "/static/media/ru.0838cf1dbe97a4fa1792132d2013e104.svg",
+    "main.376879ea.css.map": "/static/css/main.376879ea.css.map",
+    "main.4219e8b8.js.map": "/static/js/main.4219e8b8.js.map",
+    "453.2bd1e341.chunk.js.map": "/static/js/453.2bd1e341.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.376879ea.css",
+    "static/js/main.4219e8b8.js"
+  ]
+}
